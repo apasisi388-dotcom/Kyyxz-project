@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>For Bilaa ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{ margin:0; padding:0; box-sizing:border-box; font-family:'Poppins',sans-serif; }
+body{ overflow:hidden; position:fixed; width:100vw; height:100vh; background:#050505; color:white; }
+.slider{ display:flex; width:500vw; height:100vh; transition:1s; }
+.slide{ width:100vw; height:100vh; display:flex; flex-direction:column; justify-content:center; align-items:center; padding:20px; position:relative; overflow:hidden; }
+.slide-scroll { overflow-y: auto !important; overflow-x: hidden !important; display: block; padding: 40px 15px 80px 15px; }
+
+/* Komponen Umum */
+.star{ position:absolute; width:3px; height:3px; background:white; border-radius:50%; animation:blink 2s infinite; z-index: 1; }
+@keyframes blink{ 50%{opacity:.3;} }
+.btn{ margin-top:25px; padding:12px 30px; border:none; border-radius:50px; background:#ff4da6; color:white; font-size:16px; cursor:pointer; box-shadow:0 0 20px #ff4da6; z-index: 10; }
+.btn-sticky { display: block; margin: 20px auto 40px auto; }
+.btn-jumpscare { background:#ff0000; box-shadow:0 0 20px #ff0000; }
+
+/* Galeri */
+.vertical-gallery { display: flex; flex-direction: column; align-items: center; width: 100%; max-width: 350px; margin: 0 auto; }
+.gallery-item { width: 100%; margin-bottom: 20px; }
+.gallery-item img { width: 100%; border-radius: 25px; border: 2px solid #ff4da633; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); object-fit: cover; }
+.mid-text { font-size: 13px; letter-spacing: 2px; color: #aaa; text-transform: uppercase; margin: 15px 0; text-align: center; }
+
+/* I LOVE YOU (Menyamping) */
+.love-wrap{ display:flex; align-items:center; gap:15px; }
+.love{ font-size:40px; font-weight:700; color:#ff4da6; text-shadow:0 0 10px #ff4da6; }
+
+/* Portfolio */
+.portfolio{ text-align:center; }
+.profile-box{ width:180px; height:180px; border-radius:20px; overflow:hidden; border:3px solid #00ffe1; box-shadow:0 0 30px #00ffe1; margin:0 auto; }
+.profile-box img{ width:100%; height:100%; object-fit:cover; }
+.portfolio h1{ margin-top:15px; font-size:45px; color:#00ffe1; text-shadow:0 0 20px #00ffe1; }
+.portfolio p{ margin-top:5px; font-size:16px; }
+
+.flower{ font-size:120px; animation:grow 2s forwards; transform:scale(0); }
+@keyframes grow{ to{ transform:scale(1); } }
+.title{ font-size:40px; margin-top:15px; text-shadow:0 0 20px #ff4da6; }
+.letter{ max-width:700px; font-size:20px; line-height:1.8; text-align:center; color:#fff; white-space: pre-line; }
+</style>
+</head>
+<body>
+
+<div class="slider" id="slider">
+
+<!-- SLIDE 1 -->
+<section class="slide">
+<div class="flower">🌷</div>
+<h1 class="title">hai bilaa 🤍</h1>
+<p>aku punya sesuatu buat kamu...</p>
+<p>penasaran ya? buka makanya</p>
+<button class="btn" onclick="nextSlide()">Mulai</button>
+</section>
+
+<!-- SLIDE 2 -->
+<section class="slide">
+<div class="letter" id="typing"></div>
+<button class="btn" onclick="nextSlide()">Next</button>
+</section>
+
+<!-- SLIDE 3 -->
+<section class="slide slide-scroll">
+<h1 style="text-align: center; margin-bottom: 20px; font-size: 24px;">My Princes 📸</h1>
+<div class="vertical-gallery">
+    <div class="gallery-item"><img src="https://i.ibb.co.com/YBGJWy74/IMG-20260525-WA0046-1.jpg" alt="IMG-20260525-WA0046-1" border="0"></a></div>
+    <div class="mid-text">Have a wonderful day!🤍 <span>FROM ME ♡</span></div>
+    <div class="gallery-item"><img src="https://i.ibb.co.com/xSzyNrMF/IMG-20260525-WA0045-1.jpg" alt="IMG-20260525-WA0045-1" border="0"></a></div>
+</div>
+<button class="btn btn-sticky" onclick="nextSlide()">Next</button>
+</section>
+
+<!-- SLIDE 4 -->
+<section class="slide">
+<div class="love-wrap">
+<div class="love">I</div>
+<div class="love">LOVE</div>
+<div class="love">YOU🤍</div>
+</div>
+<button class="btn" onclick="nextSlide()">Next</button>
+</section>
+
+<!-- SLIDE 5 -->
+<section class="slide">
+<div class="portfolio">
+<div class="profile-box"><img src="https://i.ibb.co.com/MkN4NdrK/IMG-20260529-WA0069.jpg" alt="IMG-20260529-WA0069" border="0"></a>"Profil"></div>
+<h1>KYYZ</h1>
+<p>WEB DEVELOPER</p>
+<p>HTML • CSS • JS</p>
+<p>Creating Modern Website</p>
+<p>Portfolio Personal Project</p>
+<br>
+<p>© 2026 KYYZ OFFICIAL</p>
+<button class="btn btn-jumpscare" onclick="jumpscare()">Pencet Ini</button>
+</div>
+</section>
+
+</div>
+
+<script>
+for(let i=0;i<60;i++){
+let star=document.createElement("div");
+star.className="star";
+star.style.left=Math.random()*100+"vw";
+star.style.top=Math.random()*100+"vh";
+document.body.appendChild(star);
+}
+
+function jumpscare() {
+    alert("DORRR! I LOVE YOU AHAK");
+}
+
+let current=0;
+function nextSlide(){ if(current<4){ current++; document.getElementById("slider").style.transform=`translateX(-${current*100}vw)`; } }
+
+const text=`hai bilaaaa ❤️\n\nmakasih ya udah hadir di hidup aku.\n\nkadang kamu bikin aku ketawa,\nkadang bikin aku salting,\nkadang bikin aku kangen.\n\ntapi dari semua itu,\naku tetap bersyukur karena kenal kamu.\n\nsemoga senyum kamu selalu ada,\ndan semoga aku bisa jadi alasan\ndibalik senyum itu. ✨`;
+
+let i=0;
+function ketik(){ if(i<text.length){ document.getElementById("typing").innerHTML+=text.charAt(i); i++; setTimeout(ketik,40); } }
+ketik();
+</script>
+
+</body>
+</html>
